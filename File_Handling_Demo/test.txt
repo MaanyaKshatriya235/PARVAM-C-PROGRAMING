@@ -1,0 +1,3 @@
+"I'm learning C Programming first time in CEC"
+"The concept is Pointer and Array"
+"C  programming is very complicated"

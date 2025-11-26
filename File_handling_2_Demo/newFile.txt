@@ -1,0 +1,2 @@
+C is a low level language
+It has more basic knowledge
