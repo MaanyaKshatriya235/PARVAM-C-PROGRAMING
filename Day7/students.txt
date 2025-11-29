@@ -1,0 +1,32 @@
+===== STUDENT DETAILS =====
+
+Roll: 10
+Name: keisha
+Branch: cse
+Marks: 0.00
+-------------------------
+Roll: 1973412208
+Name: ¨o‰Äþÿÿÿaiml
+Branch: 
+Marks: -1.#R
+-------------------------
+Roll: 1819109729
+Name: 
+Branch: páŸu?Gþÿÿÿvgbvv
+Marks: 6678.00
+-------------------------
+Roll: 1
+Name: maanya
+Branch: aiml
+Marks: 0.00
+-------------------------
+Roll: 1973412208
+Name: %+½ºþÿÿÿaiml
+Branch: 
+Marks: -1.#R
+-------------------------
+Roll: 1819109729
+Name: 
+Branch: páŸu¤ö<Ýþÿÿÿaiml
+Marks: 90.00
+-------------------------
