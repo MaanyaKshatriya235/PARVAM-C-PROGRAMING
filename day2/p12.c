@@ -1,3 +1,4 @@
+//Assignment grade based on marks
 #include<stdio.h>
 int main (){
     int marks=85;
